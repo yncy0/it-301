@@ -1,0 +1,14 @@
+bin/
+obj/
+*.pdb
+*.suo
+*.user
+
+*.tmp
+*.bak
+
+.vs/
+*.vssscc
+*.vspscc
+
+packages/
